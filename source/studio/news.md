@@ -513,7 +513,7 @@ Here are the release notes for Apache Directory Studio 2.0.0-M2:
 * [DIRSTUDIO-739](https://issues.apache.org/jira/browse/DIRSTUDIO-739) - Using 'Quick Search' in the DN editor while editing some object cancels editing and jumps to 'Quick Search' in the main window
 * [DIRSTUDIO-759](https://issues.apache.org/jira/browse/DIRSTUDIO-759) - Exit confirmation dialog is showed twice when quitting the application by closing the window on Linux and Windows
 * [DIRSTUDIO-760](https://issues.apache.org/jira/browse/DIRSTUDIO-760) - Unable to bind on an Active Directory server using 'domain\userid'
-* [DIRSTUDIO-763](https://issues.apache.org/jira/browse/DIRSTUDIO-763) - Typo in some English error messages ('occured' instead of 'occurred')
+* [DIRSTUDIO-763](https://issues.apache.org/jira/browse/DIRSTUDIO-763) - Typo in some English error messages ('occurred' instead of 'occurred')
 
 Click here to view the full [Release Notes](changelog.html).
 
