@@ -50,6 +50,7 @@ title: Team
 | Shawn E Smith | ussmith | Committer ||||
 | Stephen McConnell | mcconnell | Committer |||| 
 | Steve Moyer | smoyer1 | Committer ||||
+| Tess Hoffman | zrhoffman | Committer ||||
 | Timothy Bennett | tbennett | Committer |||| 
 | Wei Zhou | littlezhou |  Committer ||||
 | Yaning Xu | yaning |  Committer ||||
